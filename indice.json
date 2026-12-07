@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "sequenza": 1,
+  "pubblicatoIl": "2026-12-07T09:11:30Z",
+  "release": [
+    {
+      "versione": "0.2.0",
+      "sha": "a351a858a82a5a2e05b73098486a4340a008e283",
+      "gravita": "normale",
+      "pubblicataIl": "2026-12-07T09:11:30Z",
+      "note": "https://releases.frontedo.eu/0.2.0/",
+      "immagine": "sha256:be38d05062f18506a302ec3efed6842b4635c860059efc43cbe09572ed05737a"
+    }
+  ]
+}
