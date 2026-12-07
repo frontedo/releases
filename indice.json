@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequenza": 1,
-  "pubblicatoIl": "2026-12-07T09:11:30Z",
+  "sequenza": 2,
+  "pubblicatoIl": "2026-12-07T17:00:35Z",
   "release": [
     {
       "versione": "0.2.0",
@@ -10,6 +10,14 @@
       "pubblicataIl": "2026-12-07T09:11:30Z",
       "note": "https://releases.frontedo.eu/0.2.0/",
       "immagine": "sha256:be38d05062f18506a302ec3efed6842b4635c860059efc43cbe09572ed05737a"
+    },
+    {
+      "versione": "0.2.1",
+      "sha": "d308a47341845a363bc89e8e6c88e22751ba37f9",
+      "gravita": "normale",
+      "pubblicataIl": "2026-12-07T17:00:35Z",
+      "note": "https://releases.frontedo.eu/0.2.1/",
+      "immagine": "sha256:84658fa07faa99bd9601b7bbb4600982d189e98ee34851a36b4f7b35a299745a"
     }
   ]
 }
