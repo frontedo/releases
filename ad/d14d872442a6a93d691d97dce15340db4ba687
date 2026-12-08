@@ -1,0 +1,19 @@
+indice.json
+  s_038915ed3bd939::t_7a75127e0df8bd 3-4,21-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "add14d872442a6a93d691d97dce15340db4ba687",
+  "prompts": {},
+  "sessions": {
+    "s_038915ed3bd939": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fb7c7630-1c60-48b8-95ec-e58c45e7aca2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Alan Curtis <info@myaiplugins.com>"
+    }
+  }
+}
