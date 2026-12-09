@@ -1,0 +1,16 @@
+0.2.3/index.html
+  h_84b954f592ea5a 1-25
+indice.json
+  h_84b954f592ea5a 3-4,29-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "512813ca4106eb97b6e8520847578cf7e9a3df84",
+  "prompts": {},
+  "humans": {
+    "h_84b954f592ea5a": {
+      "author": "Alan Curtis <info@myaiplugins.com>"
+    }
+  }
+}
