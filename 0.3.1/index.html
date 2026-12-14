@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontedo 0.3.1: novità</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+</head>
+<body>
+<h1>Frontedo 0.3.1</h1>
+<pre>
+Italiano
+- Il limite ai tentativi del codice di verifica in due passaggi ora regge anche sotto carico. Prima, chi conosceva già la password di un utente poteva provare molti codici insieme e il limite li contava come uno solo; ora ogni tentativo viene contato prima di essere controllato. Invariato: dopo il quarto codice sbagliato di fila la verifica resta chiusa per qualche secondo, e l'attesa raddoppia fino a un tetto di quindici minuti; l'account non si blocca mai in modo definitivo. Per chi usa il pannello normalmente non cambia niente, salvo un messaggio nuovo se il database non è raggiungibile.
+
+English
+- The limit on attempts at the two-step verification code now holds under load too. Before, someone who already knew a user's password could try many codes at once and the limit counted them as one; now every attempt is counted BEFORE it is checked. Unchanged: after the fourth wrong code in a row the verification stays closed for a few seconds, and the wait doubles up to a cap of fifteen minutes; the account is never locked permanently. Nothing changes for normal use, except a new message if the database cannot be reached.
+</pre>
+</body>
+</html>
