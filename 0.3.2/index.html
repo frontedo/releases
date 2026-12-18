@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontedo 0.3.2: novità</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem auto;max-width:60rem;padding:0 1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+</head>
+<body>
+<h1>Frontedo 0.3.2</h1>
+<pre>
+Italiano
+- Un super-admin non può più azzerare il secondo fattore di un provider, né sospenderlo. La regola ora è una sola e vale prima di qualunque effetto: un provider può agire su tutti i ruoli; un super-admin su un super-admin, un editor e un viewer, mai su un provider; un editor e un viewer su nessuno. Il pulsante di azzeramento non compare più dove il pannello lo rifiuterebbe.
+- La risposta a un modulo pubblico non restituisce più la riga appena creata. Chi invia un modulo riceve ora una conferma vuota; i dati restano salvati e arrivano ai responsabili come prima. Se il tuo sito legge dei campi dalla risposta di un invio, ora trova un oggetto vuoto: il sito standard non lo fa.
+- L'avviso «questa pagina non è indicizzabile» non mostra più i domini di altre Property. Prima un editor assegnato a una Property poteva leggere, da quell'avviso, i domini dei siti non indicizzati di un'altra.
+- I registri del server non riportano più i nomi dei file né gli errori grezzi quando l'elaborazione di un file multimediale ha un problema (vale per l'elaborazione dei file caricati e, se un giorno si accende, per il riconciliatore: oggi resta spento). I registri già scritti prima dell'aggiornamento non vengono riscritti.
+- Componenti aggiornati; in uno di essi sono corrette due vulnerabilità note (nessuna azione da parte tua).
+- Le richieste su un prodotto, dal lato del pannello. Un prodotto si può collegare a un modulo e il server giudica la richiesta che arriva: una riga con il prodotto, la variante e la quantità. Resta spento con il catalogo, e il pulsante sul sito arriva in una versione successiva.
+- Un rifiuto del server si legge nella lingua della richiesta, anche per il blocco di una modifica e per la lingua non ammessa (solo nelle risposte REST: un client diverso dal pannello che non indica la lingua riceve ora l'inglese al posto dell'italiano).
+- Più controlli e strumenti interni (il riconciliatore dei file multimediali ha ora gli strumenti per essere acceso con cautela, ma resta spento). Nessuna azione da parte tua.
+
+English
+- A super-admin can no longer reset a provider's second factor, nor suspend one. The rule is now a single one and holds before any effect: a provider may act on every role; a super-admin on a super-admin, an editor and a viewer, never on a provider; an editor and a viewer on nobody. The reset button no longer shows where the panel would refuse it.
+- The answer to a public form no longer returns the row just created. Whoever sends a form now receives an empty confirmation; the data stays saved and reaches the people in charge as before. If your website reads fields from the answer to a submission, it now finds an empty object: the standard website does not.
+- The «this page is not indexable» notice no longer shows the domains of other Properties. Before, an editor who is a member of one Property could read, from that notice, the domains of the non-indexed sites of another.
+- The server logs no longer carry file names or raw errors when the processing of a media file has a problem (this holds for the processing of uploaded files and, if it is ever switched on, for the reconciler: today it stays off). Logs written before the update are not rewritten.
+- Components updated; in one of them two known vulnerabilities are fixed (nothing for you to do).
+- Inquiries about a product, panel side. A product can be bound to a form and the server judges the inquiry that comes in: one line with the product, the variant and the quantity. It stays off with the catalogue, and the button on the website comes in a later version.
+- A server refusal is read in the language of the request, also for the block of an edit and for a language that is not allowed (REST responses only: a client other than the panel that sends no language now gets English where it got Italian).
+- More checks and internal tools (the media-files reconciler now has the tools to be switched on with care, and it stays off). Nothing for you to do.
+</pre>
+</body>
+</html>
